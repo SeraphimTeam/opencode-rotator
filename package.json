@@ -1,0 +1,25 @@
+{
+  "name": "opencode-rotator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs",
+    "./server": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "npm run build:gui && npm run build:server",
+    "build:gui": "vite build",
+    "build:server": "vite build -c vite.server.config.ts",
+    "watch": "vite build --watch"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.5"
+  },
+  "devDependencies": {
+    "solid-js": "^1.9.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
